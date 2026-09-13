@@ -157,6 +157,7 @@ namespace ReducedLung::PipeFlow1D
    * A / par t) + (par (A * u) / par x) = 0 (II) : (par u / par t) + 1/rho (par p / par x) +
    * viscosity * u / A = 0
    */
+  FOUR_C_API(FOUR_C_CORE)
   void pipe_flow_1d_main();
 
 }  // namespace ReducedLung::PipeFlow1D
